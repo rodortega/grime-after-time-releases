@@ -13,7 +13,7 @@ This repository only holds playable builds. Download the latest zip from the [Re
 *The HQ: van, contract board, toys and lockers*
 
 ![Lockers: pick your suit colours](screenshots/03-locker.jpg)
-*Lockers: pick your suit colours and suit art*
+*Lockers: pick your suit colours and suit art (taken before the 0.6 locker)*
 
 ![The crew shop](screenshots/04-crew-shop.jpg)
 *The crew shop*
@@ -21,7 +21,7 @@ This repository only holds playable builds. Download the latest zip from the [Re
 ![The HUD: time and clean bars, and the hint bubble](screenshots/05-grab-and-hud.jpg)
 *The HUD: time and clean bars at the top left (taken before the hint moved to a small pill at the bottom centre)*
 
-![Job options: papers stuck anywhere on the whiteboard above the table](screenshots/v0.5/paper-board.jpg)
+![Job options: papers stuck anywhere on the whiteboard above the table](screenshots/13-job-papers.jpg)
 *Job options (0.5): carry a paper from the table and let go of it anywhere on the whiteboard; it sticks there and counts*
 
 ![The vacuum and the power washer](screenshots/06-vacuum-and-washer.jpg)
@@ -52,6 +52,8 @@ This repository only holds playable builds. Download the latest zip from the [Re
 ### The job
 - Every round is a **different random party**: a new floor plan, kitchen corner, interior walls, furniture, stains, trash and guests, so no two jobs look the same.
 - **Furniture colour themes**: each house picks one of ten themes that suits its style, so the sofas, chairs and wooden pieces match (with the odd piece out).
+- **Lots of clay furniture**: around 100 kinds of furniture and ornaments to put back (sofas, chairs, tables, beds, cabinets, lamps, plants, kitchen gadgets, party gear, collectibles and more) and over 40 built-in pieces that are part of the house, from bookcases and fireplaces to a grand piano, pool table, arcade cabinet, jukebox, wine wall, bunk bed, suit of armour and a clawfoot tub. Every model has a hand-made clay texture.
+- **Luxury houses** from level 25: marble, terrazzo, parquet and tiled floors, luxury wall tiles in kitchens and bathrooms, and grand ceilings (gilded coffers, pressed tin, a sky fresco and more); the sofa, armchair, coffee table, dining set and bar stools often come in their luxury versions (chesterfield, wingback, glass, round marble, velvet, brass).
 - **Getting in**: the crew starts in a round, igloo-like **dome** at the end of a plastic **decontamination tunnel** that leads to the front door, which is open from the start. The washer, the vacuum and leaf blower on their rack and the glue gun on its stand all start in the dome, nothing outside the tunnel and the house can be seen, and a patch just inside the door is kept clear of mess. The house bin can be carried with its load.
 - **Clean up**: wash away stains, bin the trash, and carry furniture and ornaments back to where they stood before the party.
 - **Wall pieces to glue back**: every round some wall decoration (a painting, a poster, a clock and so on) has come off its wall and lies on the floor. It only counts as put back once it hangs on its wall again, and only the glue gun can put it there. Bigger houses have more of them.
@@ -65,12 +67,12 @@ This repository only holds playable builds. Download the latest zip from the [Re
 ### Time travel
 - A **rewind gadget** sends you back into the party to watch what happened from the guests' own eyes and see where things belonged. Switch between guests, look around freely, and watch the party lights sweep the dance floor and the music play.
 - The past is drunk and dark: double vision, moving-head lights and no furniture moving, so you can learn the original layout. Others on your crew see you as a clay ball while you are away.
-- Your crew can talk to you across time: **proximity voice chat** with a ghostly effect between the past and the present.
+- Your crew can talk to you across time: **proximity voice chat** with a ghostly effect between the past and the present. Music and ambience dip while a crewmate is talking.
 
 ### Cleaning and chaos
-- Tools, **all in every job from the start** (the shop only makes them stronger): a **power washer** with an 8 m hose and a narrow jet or a wide fan, a **vacuum** that sucks up any small loose thing (you can see the air rushing in; empty it into the bin, or dump it on the floor when full), a leaf blower, the **super glue gun** and the house bin (plus trash bags and extra washers you can buy).
+- Tools, **all in every job from the start** (the shop only makes them stronger): a **power washer** with an 8 m hose (a physics chain that drags, drapes and snags round furniture and doorways) and a narrow jet or a wide fan, a **vacuum** that sucks up any small loose thing (you can see the air rushing in; empty it into the bin, or dump it on the floor when full), a leaf blower, the **super glue gun** and the house bin (plus trash bags and extra washers you can buy).
 - The **super glue gun** lies next to the washer on every level. It shoots a bead of glittering goo up to 30 m at anything: a wall, the floor, furniture, trash, even a crewmate. The first loose piece (or player) that touches a bead is stuck to whatever the bead sits on. A piece you are carrying sticks too: it leaves your hands and stays on the goo. Stuck things are pressed right against each other, with only a thin layer of squashed goo between them. Glue gets in the way but is not trash and is not scored. Only the power washer removes it (about 10 seconds per bead), and a player stuck in glue cannot wash themselves free. Glue more than 5 things together and the whole group is stuck for good until you wash a bead off. You start each job with 5 shots; the shop's Glue tank gives more. The goo flies out of the muzzle in a spray of sparks, lands flat, bounces and settles into a sphere.
-- **Grab** things with a stretchy clay rope, throw them, and bonk trash off your crew. **Left click picks up** (and with a piece in hand, a tap drops it and a hold throws it), **E drops** (hold E to throw), the **mouse wheel turns** what you carry and right click is a tool's second action (gamepad: right trigger, X, the bumpers). What you carry never drops by itself. Every key is rebindable.
+- **Grab** things with a stretchy clay rope, throw them, and bonk trash off your crew. **Left click or E picks up** (and with a piece in hand, a tap drops it and a hold throws it), **E drops** (hold E to throw), the **mouse wheel turns** what you carry and right click is a tool's second action (gamepad: right trigger, X, the bumpers). What you carry never drops by itself. Every key is rebindable.
 - The chaos is part of the game: washer knockback, wet floors that make you slip, the hose tripping you, clay flops, banana peels, dragging a crewmate by the rope and even **binning them**.
 - At the end of the job the crew is lined up for the **owner's inspection**: one of ten mean owners walks every room, then slaps a random player if the house is below the pass mark, and hands over the cash.
 - A **wall phone** by the front door: hold the grab button on it for 5 seconds (a ring fills from green to red) to call the owner and finish the job. The front door swings for the owner, with a blinding white light outside, and an invoice blames players for broken items.
@@ -83,15 +85,15 @@ This repository only holds playable builds. Download the latest zip from the [Re
 ### The HQ
 A walk-around hangout between jobs:
 - The **van** you all walk into to start a job, a contract board with the next job's details, and the **job-options papers** on a table against the wall (stick them anywhere on the whiteboard above it).
-- **Crew shop** at a big computer, in pages of five: crew-wide upgrades in three tiers each: the power washer, sprint and carry strength, extra time, the trash bag, the rewind gadget, the vacuum, the leaf blower, another washer and the glue tank (more shots for the glue gun), plus **jukebox tracks** to buy.
-- A **trophy shelf**; **20 achievements** with crew ranks shown on your name tag; and the owners' reviews of your work, which show on the job-complete screen.
+- **Crew shop** at a computer with a live, animated screen, in pages of five: crew-wide upgrades in three tiers each: the power washer, sprint and carry strength, extra time, the trash bag, the rewind gadget, the vacuum, the leaf blower, another washer and the glue tank (more shots for the glue gun), plus **jukebox tracks** to buy.
+- A carbon-steel **trophy shelf** with a spot for every rare collectible you bring home, **collection shelves** along the wall, **20 achievements** with crew ranks shown on your name tag; and the owners' reviews of your work, which show on the job-complete screen.
 - Six **practice rooms** upstairs (the second floor now has a ceiling with lamps): the washer range, a furniture placing drill, a trash toss, and one room each for the **vacuum**, the **leaf blower** and the **glue gun**, with score boards and a reset post. The rooms are furnished with clay workbenches, wooden crates and a framed painting to glue back. The tools work there before you buy them.
 - Toys: a basketball hoop, a jukebox and a punch bag.
-- **Lockers and a mirror** to change how you look.
+- **Lockers and a wide mirror** to change how you look.
 - A **how-to-play screen**: eight pages, one instruction each, every one playing a short, sped-up and slightly silly clip from the game (shown the first time you play on a PC and reachable from the main menu and the pause menu) and short first-time tips.
 
 ### Your look
-- Everyone wears a clay cleaning suit with a dark visor. Choose three colours (suit, trim, gloves and boots) from ten swatches, type your own nickname (up to 15 letters), and decorate the suit with **preset art**: sixteen patterns (stripes, hazard, checker, dots, camo, stars, zigzag, waves, grid, chevrons, diamonds, plaid, bubbles, teeth, splats) and an ink colour for each of the helmet, torso, arms and legs. The wide locker shows a **live preview of your suit** that you drag to turn.
+- Everyone wears a clay cleaning suit with a dark visor. In the locker, step through six parts (helmet, torso, arms, legs, trim, gloves and boots) with left and right arrows and give each its own colour from ten swatches; the helmet, torso, arms and legs also take one of sixteen **patterns** (stripes, hazard, checker, dots, camo, stars, zigzag, waves, grid, chevrons, diamonds, plaid, bubbles, teeth, splats) in an ink colour. Type your own nickname (up to 15 letters). The locker shows a **live preview of your suit** that you drag to turn.
 
 ### The HUD
 - A small beige card at the top left shows two bars: **time left** (a clock) and **how clean the house is** (a sparkle). The time bar turns red in the last minute.
@@ -105,6 +107,6 @@ A walk-around hangout between jobs:
 - Keyboard and mouse, or a gamepad.
 
 ## Playing
-- Windows 64-bit PC. Unzip first; do not run it from inside the zip.
+- Windows 64-bit PC. Unzip first; do not run it from inside the zip. Windows may say it "protected your PC" because the game is not code-signed: choose More info, then Run anyway.
 - Play solo with **Play solo**. To play with friends, one person picks **Host online (up to 4)** and shares the code; the others type it under **Join a crew** and press **Join**. Your saved game (levels, money, upgrades, trophies) is kept between sessions.
 - Found a bug or have an idea? Tell whoever sent you the build.
